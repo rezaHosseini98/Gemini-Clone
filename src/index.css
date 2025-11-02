@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+
+@font-face {
+  font-family: outfit;
+  src: url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+}
+* {
+  font-family: outfit;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+}
+
+.result::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+.loader hr {
+  animation: loader 3s infinite linear;
+}
+@keyframes loader {
+  0% {
+    background-position: -800px 0px;
+  }
+  100% {
+    background-position: 800px 0px;
+  }
+}
